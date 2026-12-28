@@ -113,7 +113,7 @@ button { color: inherit; }
 .draw-button { width: 100%; margin-top: 19px; }
 .button-star { color: #edc477; }
 .ritual-disclaimer { margin: 12px 0 0; color: #aaa092; font-size: 9px; letter-spacing: .04em; }
-.poem-stage { min-height: 416px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid #e0d6c5; background-color: #f3eee3; background-image: linear-gradient(rgba(77,61,42,.025) 1px, transparent 1px), linear-gradient(90deg,rgba(77,61,42,.025) 1px, transparent 1px); background-size: 21px 21px; }
+.poem-stage { min-height: 470px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid #e0d6c5; background-color: #f3eee3; background-image: linear-gradient(rgba(77,61,42,.025) 1px, transparent 1px), linear-gradient(90deg,rgba(77,61,42,.025) 1px, transparent 1px); background-size: 21px 21px; }
 .poem-stage::before { content: ""; position: absolute; inset: 13px; border: 1px solid rgba(179,153,110,.31); pointer-events: none; }
 .poem-watermark { position: absolute; right: 32px; bottom: -63px; color: rgba(184,59,52,.035); font: 280px var(--serif); }
 .poem-corner { width: 17px; height: 17px; position: absolute; border-color: var(--gold); }
@@ -122,16 +122,16 @@ button { color: inherit; }
 .placeholder-symbol { color: var(--gold); font-size: 29px; }
 .poem-placeholder p { margin: 14px 0 18px; font: 15px/2 var(--serif); letter-spacing: .08em; }
 .placeholder-caption { color: #aaa092; font-size: 8px; letter-spacing: .18em; }
-.poem-result { width: min(500px, calc(100% - 90px)); position: relative; z-index: 1; padding: 42px 0 35px; animation: reveal .65s ease both; }
+.poem-result { width: min(500px, calc(100% - 90px)); position: relative; z-index: 1; padding: 35px 0 30px; animation: reveal .65s ease both; }
 @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
 .poem-meta { display: flex; justify-content: space-between; color: #8b8070; font-size: 9px; letter-spacing: .11em; }
 .poem-red-seal { position: absolute; right: 2px; top: 40px; display: grid; place-content: center; width: 42px; height: 42px; border: 1px solid var(--red); color: var(--red); font: 11px/1.25 var(--serif); text-align: center; transform: rotate(6deg); }
-.poem-result h3 { margin: 30px 0 19px; color: var(--red); font: 500 29px var(--serif); letter-spacing: .12em; text-align: center; }
-.poem-lines { margin: 0; font: 16px/2 var(--serif); letter-spacing: .12em; text-align: center; }
-.poem-divider { display: flex; align-items: center; gap: 15px; margin: 23px 35px 15px; color: var(--gold); font-size: 11px; }
+.poem-result h3 { margin: 20px 0 14px; color: var(--red); font: 500 29px var(--serif); letter-spacing: .12em; text-align: center; }
+.poem-lines { margin: 0; font: 15px/1.8 var(--serif); letter-spacing: .12em; text-align: center; white-space: pre-line; }
+.poem-divider { display: flex; align-items: center; gap: 15px; margin: 16px 35px 10px; color: var(--gold); font-size: 11px; }
 .poem-divider::before,.poem-divider::after { content: ""; height: 1px; flex: 1; background: #d9ccb4; }
 .poem-reading { margin: 0; color: #71695d; font-size: 11px; line-height: 2; letter-spacing: .04em; text-align: justify; }
-.poem-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 23px; color: #948a7a; font: 9px var(--serif); letter-spacing: .08em; }
+.poem-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; color: #948a7a; font: 9px var(--serif); letter-spacing: .08em; }
 .poem-foot button { padding: 0; border: 0; color: var(--red); background: none; cursor: pointer; font-size: 10px; }
 .poem-foot button span { margin-left: 6px; font-size: 15px; }
 
@@ -252,7 +252,7 @@ button { color: inherit; }
   .hero-bottom { left: 0; bottom: 22px; font-size: 7px; gap: 8px; }.hero-index { bottom: 22px; font-size: 7px; }
   .intro-inner { min-height: 105px; gap: 12px; }.intro-inner .section-kicker { max-width: 76px; font-size: 7px; line-height: 1.6; }.intro-inner p { max-width: 230px; font-size: 15px; line-height: 1.8; }.intro-flower { right: 0; font-size: 36px; }
   .section-pad { padding: 67px 0 74px; }.section-heading h2 { margin-top: 13px; font-size: 26px; }.section-heading p { max-width: 290px; font-size: 10px; line-height: 1.8; }.section-kicker { font-size: 8px; }.heading-seal { width: 42px; height: 42px; margin-right: 0; font-size: 12px; }
-  .fortune-layout { grid-template-columns: 1fr; gap: 22px; margin-top: 34px; }.ritual-card { min-height: 400px; padding: 21px 20px; }.poem-stage { min-height: 390px; }.poem-result { width: calc(100% - 58px); }.poem-result h3 { font-size: 25px; }.poem-reading { font-size: 10px; }
+  .fortune-layout { grid-template-columns: 1fr; gap: 22px; margin-top: 34px; }.ritual-card { min-height: 400px; padding: 21px 20px; }.poem-stage { min-height: 470px; }.poem-result { width: calc(100% - 58px); }.poem-result h3 { font-size: 25px; }.poem-reading { font-size: 10px; }
   .studio-link { font-size: 9px; }.studio-layout { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; }.studio-controls h3 { margin-top: 20px; }.amulet-display { min-height: 365px; }
   .wall-heading { align-items: end; gap: 10px; }.wall-write { padding: 9px 10px; white-space: nowrap; font-size: 8px; }.wall-toolbar { align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-top: 30px; }.wall-filters { order: 3; width: 100%; overflow-x: auto; }.filter-chip { white-space: nowrap; padding: 7px 9px; }.wall-date { margin-left: auto; font-size: 8px; }.blessing-grid { grid-template-columns: repeat(2,1fr); gap: 9px; }.blessing-card { min-height: 190px; padding: 15px 13px; }.blessing-card p { margin: 26px 0 24px; font-size: 12px; }.card-footer { left: 13px; right: 13px; font-size: 7px; }.wall-bottom { gap: 8px; font-size: 6px; }.wall-bottom a { white-space: nowrap; font-size: 8px; }
   .culture-section { grid-template-columns: 1fr; }.culture-art { min-height: 310px; }.culture-art::before { width: 220px; height: 220px; top: 44px; }.culture-seal { width: 75px; height: 75px; font-size: 20px; }.orbit-one { top: 50px; }.orbit-two { top: 148px; }.culture-art-caption { left: 7%; bottom: 25px; font-size: 13px; }.culture-art-index { top: 18px; }
